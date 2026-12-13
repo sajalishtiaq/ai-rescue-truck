@@ -11,7 +11,7 @@ AI2002 Artificial Intelligence, Semester Project (Path B, Hardware), Group 25, F
 | | |
 |---|---|
 | Demo video | https://drive.google.com/drive/folders/1Rb9sRAbd7ROXHmW5_UuwWzSDjmFYRVIi |
-| Project report | [docs/AI_Rescue_Truck_Report.pdf](docs/AI_Rescue_Truck_Report.pdf) |
+| Project report | [docs/AI_Rescue_Truck_Report.pdf](AI_Rescue_Truck_Report_Final.docx) |
 
 <!-- Put a photo or GIF of the truck here:  ![The truck](docs/media/truck.jpg) -->
 
