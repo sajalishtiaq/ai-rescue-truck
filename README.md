@@ -4,13 +4,13 @@ An Arduino-based firefighting truck that drives to a fire along the shortest obs
 
 AI2002 Artificial Intelligence, Semester Project (Path B, Hardware), Group 25, FAST NUCES Islamabad, Fall 2026.
 
-![Status](https://img.shields.io/badge/status-prototype-orange) ![Arduino](https://img.shields.io/badge/Arduino-Uno-00979D) ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB) ![License](https://img.shields.io/badge/code-MIT-green)
+![Status](https://img.shields.io/badge/status-prototype-orange) ![Arduino](https://img.shields.io/badge/Arduino-Uno-00979D) ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB) 
 
 ## Demo
 
 | | |
 |---|---|
-| Demo video | **ADD YOUR VIDEO LINK HERE** (YouTube unlisted or Google Drive) |
+| Demo video | https://drive.google.com/drive/folders/1Rb9sRAbd7ROXHmW5_UuwWzSDjmFYRVIi |
 | Project report | [docs/AI_Rescue_Truck_Report.pdf](docs/AI_Rescue_Truck_Report.pdf) |
 
 <!-- Put a photo or GIF of the truck here:  ![The truck](docs/media/truck.jpg) -->
@@ -82,9 +82,9 @@ ai-rescue-truck/
   python/train_model.py                    trains and compares the models
   python/rescue_controller.py              A*, serial link, classifier, mission
   python/fire_model.joblib                 trained Random Forest
-  python/data/                             Zenodo files go here (see below)
-  python/results/                          confusion matrices and comparison plot
+  data/                                    Zenodo files go here (see below)
   docs/                                    report PDF, wiring diagrams, media
+  Evidence/                                Demo video, coding evidences
 ```
 
 ## Quick start
@@ -184,12 +184,11 @@ Bluetooth link, onboard obstacle sensing, wheel encoders or camera position corr
 
 Group 25, Section B, FAST NUCES Islamabad
 
-- Ibrahim Tahir
 - Sajal Ishtiaq
+- Ibrahim Tahir
 - Fahad Shoaib
 
-## Credits and licence
+## Credits
 
-- Code: MIT licence.
 - Dataset: Maltezos, E., Petousakis, K., Karagiannidis, L., Dadoukis, A., Ouzounoglou, E. (2022). *Fire, smoke and gas leakage detection Dataset*. Zenodo. <https://doi.org/10.5281/zenodo.6616632> (CC BY 4.0).
 - A\*: Hart, Nilsson and Raphael (1968). Random Forest: Breiman (2001). scikit-learn: Pedregosa et al. (2011).
