@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# large media: upload videos to YouTube/Drive and link them in the README
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# personal data collected on the truck (optional)
+truck_data.csv
